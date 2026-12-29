@@ -12,6 +12,10 @@ I build software across automation, full-stack development, and quantitative res
   Since April 2026, I've developed and maintained production automation systems supporting seven storage locations across Washington. My work includes booking synchronization, customer intake, Stripe payments, DocuSeal lease signing, and automated SMS and email notifications using Google Apps Script and Pipedream.
   [Moving Vehicle System](https://github.com/SolomonBell/vehicle-script) · [Maintenance Booking System](https://github.com/SolomonBell/maintenance-script)
 
+- **Software Factory — Autonomous Development System**: 
+  Turns GitHub issues into tested, reviewed pull requests using separate AI agents to plan, build, and review each change, while I decide what merges. I set the goals, operating policies, and approval boundaries, and used Claude Code and Codex for the implementation. Written in Python with GitHub Actions, pytest, and Ruff.
+  [Repository](https://github.com/SolomonBell/software-factory)
+
 - **Strategy Foundry — Quantitative Research Platform**: 
   Turns natural-language trading ideas into algorithmic strategies, backtests them on QuantConnect LEAN, and scores the results against a benchmark. Written in Python with Docker, the Anthropic Claude API, Pydantic, and pytest.
   [Repository](https://github.com/SolomonBell/strategy-foundry)
