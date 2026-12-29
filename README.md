@@ -1,51 +1,45 @@
 # Hey, I'm Solomon!
 
-I'm a student at Bucknell University studying Computer Science & Engineering and Mathematical Economics, graduating in December 2027.
+I'm studying Computer Science & Engineering and Mathematical Economics at Bucknell University and expect to graduate in December 2027. I'm interested in backend engineering, automation, and quantitative research.
 
-I build software across automation, full-stack development, and quantitative research tooling. I'm particularly interested in backend engineering, financial markets, and algorithmic trading.
+[Portfolio](https://solomonbell.com) · [LinkedIn](https://www.linkedin.com/in/SolomonBell/) · [solomon@satchsol.com](mailto:solomon@satchsol.com)
 
----
+## Selected projects
 
-## What I'm Working On
+### [Software Factory](https://github.com/SolomonBell/software-factory)
 
-- **Reliable Storage — Software Engineering**: 
-  Since April 2026, I've developed and maintained production automation systems supporting seven storage locations across Washington. My work includes booking synchronization, customer intake, Stripe payments, DocuSeal lease signing, and automated SMS and email notifications using Google Apps Script and Pipedream.
-  [Moving Vehicle System](https://github.com/SolomonBell/vehicle-script) · [Maintenance Booking System](https://github.com/SolomonBell/maintenance-script)
+I designed the workflow and approval rules for a Python system that turns GitHub issues into tested pull requests. Separate agents plan, implement, and review each change. I used Claude Code and Codex to build the system.
 
-- **Software Factory — Autonomous Development System**: 
-  Turns GitHub issues into tested, reviewed pull requests using separate AI agents to plan, build, and review each change, while I decide what merges. I set the goals, operating policies, and approval boundaries, and used Claude Code and Codex for the implementation. Written in Python with GitHub Actions, pytest, and Ruff.
-  [Repository](https://github.com/SolomonBell/software-factory)
+Across 13 runs on this repository, **77 distinct tasks led to merged pull requests**. Most were small, well-defined issues. The [offline demo](https://github.com/SolomonBell/software-factory#try-the-offline-demo) shows how the system handles a failed review and recovers from an interruption.
 
-- **Strategy Foundry — Quantitative Research Platform**: 
-  Turns natural-language trading ideas into algorithmic strategies, backtests them on QuantConnect LEAN, and scores the results against a benchmark. Written in Python with Docker, the Anthropic Claude API, Pydantic, and pytest.
-  [Repository](https://github.com/SolomonBell/strategy-foundry)
+### DropletML · Senior design at Bucknell
 
-- **Flashcards Platform — Full-Stack Application**: 
-  A multi-user spaced-repetition study platform with shared decks, AI-assisted grading and card generation, session analytics, and CSV export. Built in JavaScript with a Node.js AI proxy and Supabase.
-  [Repository](https://github.com/SolomonBell/flashcard-platform) · [firststepstudy.com](https://firststepstudy.com)
+My team is designing a computer vision tool to detect when droplets change crystallization phases in microscopy videos. I compared convolutional neural networks with classical machine learning methods and helped design a validation plan that keeps videos from the same experiment together to prevent data leakage.
 
----
+### [Strategy Foundry](https://github.com/SolomonBell/strategy-foundry)
 
-## Tools & Technologies
+I built a Python platform that turns plain-English trading ideas into strategies using the Claude API. It validates the generated code, runs backtests with QuantConnect LEAN in Docker, and compares returns against a benchmark.
 
-- **Languages:** Python, JavaScript, TypeScript, Java, C, SQL, R
-- **Web:** React, Next.js, Node.js, REST APIs
-- **Cloud, Backend & Data:** Google Apps Script, Pipedream, Supabase, Stripe API, Docker, webhooks
-- **Development & Quantitative Tools:** Git, Claude Code, QuantConnect LEAN, pytest, Ruff
+### [FirstStepStudy](https://github.com/SolomonBell/flashcard-platform) · [Live app](https://firststepstudy.com)
 
----
+I built a JavaScript study app where students can turn PDFs into flashcards, share decks, and review with spaced repetition. Supabase handles accounts and storage, and a Node.js service handles AI-assisted card generation and grading.
 
-## A Bit About Me
+## Engineering experience
 
-- **Rowing:** Over eight years of competitive rowing and more than 25 million lifetime meters.
-- **Competition:** Competed at the Head of the Charles Regatta in a Varsity 8+.
-- **Teams:** Former member of Bucknell Men's Club Crew and Potomac Boat Club's High-Performance Program.
-- **Interests:** Financial markets, quantitative trading strategies, and software engineering.
+**Reliable Storage · Software Engineering Intern · April–August 2026**
 
----
+I was the sole developer of two Google Apps Script systems for [maintenance booking](https://github.com/SolomonBell/maintenance-script) across seven locations and [vehicle rentals](https://github.com/SolomonBell/vehicle-script) for four locations.
 
-## How to Reach Me
+- Integrated Stripe payments, DocuSeal signatures, and customer notifications through Twilio and SendGrid.
+- Added locking and duplicate-event checks to prevent a rental from being processed twice.
+- Built a sandbox and a 49-test regression suite for the rental workflow.
 
-- Portfolio: [solomonbell.com](https://solomonbell.com)
-- LinkedIn: [linkedin.com/in/SolomonBell](https://www.linkedin.com/in/SolomonBell/)
-- Email: [solomon@satchsol.com](mailto:solomon@satchsol.com)
+## Tools I use
+
+- **Languages** — Python, JavaScript, TypeScript, Java, C, SQL, R
+- **Web and automation** — React, Next.js, Node.js, Supabase, Google Apps Script, Pipedream
+- **Development and testing** — Git, GitHub Actions, Docker, Linux, pytest, Ruff, Claude Code, Codex
+
+## Outside of code
+
+I've rowed more than 25 million meters over eight years of competitive rowing. I raced in the varsity eight at the Head of the Charles with Bucknell Men's Club Crew and trained with Potomac Boat Club's High-Performance Program.
