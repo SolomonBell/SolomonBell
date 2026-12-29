@@ -16,12 +16,12 @@ I build software across automation, full-stack development, and quantitative res
   Turns GitHub issues into tested, reviewed pull requests using separate AI agents to plan, build, and review each change, while I decide what merges. I set the goals, operating policies, and approval boundaries, and used Claude Code and Codex for the implementation. Written in Python with GitHub Actions, pytest, and Ruff. Across 13 runs on this repository, 77 distinct tasks led to merged pull requests.
   [Repository](https://github.com/SolomonBell/software-factory)
 
-- **DropletML — Senior Design Project**: 
-  My team at Bucknell is designing a computer vision tool to detect transitions between droplet crystallization phases in microscopy videos. I co-wrote the technical proposal, compared convolutional neural networks with classical machine learning methods, and helped plan how to test the models on data from separate experiments.
-
 - **Strategy Foundry — Quantitative Research Platform**: 
   Turns natural-language trading ideas into algorithmic strategies, backtests them on QuantConnect LEAN, and scores the results against a benchmark. Written in Python with Docker, the Anthropic Claude API, Pydantic, and pytest.
   [Repository](https://github.com/SolomonBell/strategy-foundry)
+
+- **DropletML — Senior Design Project**: 
+  My team at Bucknell is designing a computer vision tool to detect transitions between droplet crystallization phases in microscopy videos. I co-wrote the technical proposal, compared convolutional neural networks with classical machine learning methods, and helped plan how to test the models on data from separate experiments.
 
 - **Flashcards Platform — Full-Stack Application**: 
   A multi-user spaced-repetition study platform with shared decks, AI-assisted grading, flashcard generation from PDFs, session analytics, and CSV export. Built in JavaScript with a Node.js AI proxy and Supabase.
