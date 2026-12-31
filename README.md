@@ -13,18 +13,18 @@ I build software across automation, full-stack development, and quantitative res
   [Moving Vehicle System](https://github.com/SolomonBell/vehicle-script) · [Maintenance Booking System](https://github.com/SolomonBell/maintenance-script)
 
 - **Software Factory — Autonomous Development System**: 
-  Turns GitHub issues into tested, reviewed pull requests using separate AI agents to plan, build, and review each change, while I decide what merges. I set the goals, operating policies, and approval boundaries, and used Claude Code and Codex for the implementation. Written in Python with GitHub Actions, pytest, and Ruff. Across 13 runs on this repository, 77 distinct tasks led to merged pull requests.
+  Turns GitHub issues into tested, reviewed pull requests using separate AI agents to plan, build, and review each change, while I decide what merges. I set the goals, operating policies, and approval boundaries, and used Claude Code and Codex for the implementation. Across 13 runs on this repository, 77 distinct tasks led to merged pull requests.
   [Repository](https://github.com/SolomonBell/software-factory)
 
 - **Strategy Foundry — Quantitative Research Platform**: 
-  Turns natural-language trading ideas into algorithmic strategies, backtests them on QuantConnect LEAN, and scores the results against a benchmark. Written in Python with Docker, the Anthropic Claude API, Pydantic, and pytest.
-  [Repository](https://github.com/SolomonBell/strategy-foundry)
+  I built a local research dashboard that turns plain-English trading ideas into backtests, models trading costs, and compares results with SPY on unseen data. I tested the platform on 250 stocks. In two separate replays, all 572 simulated trade fills matched QuantConnect LEAN.
+  [Repository](https://github.com/SolomonBell/strategy-foundry) · [Research Results](https://github.com/SolomonBell/strategy-foundry/blob/main/docs/stock-campaign.md)
 
 - **DropletML — Senior Design Project**: 
   My team at Bucknell is designing a computer vision tool to detect transitions between droplet crystallization phases in microscopy videos. I co-wrote the technical proposal, compared convolutional neural networks with classical machine learning methods, and helped plan how to test the models on data from separate experiments.
 
-- **Flashcards Platform — Full-Stack Application**: 
-  A multi-user spaced-repetition study platform with shared decks, AI-assisted grading, flashcard generation from PDFs, session analytics, and CSV export. Built in JavaScript with a Node.js AI proxy and Supabase.
+- **FirstStepStudy — Flashcards Platform**
+  Students can generate flashcards from PDF notes, practice with spaced repetition, and get AI feedback. Teachers can share decks and track class progress. I migrated the AI backend from Railway to Vercel Functions and added per-request token limits.
   [Repository](https://github.com/SolomonBell/flashcard-platform) · [firststepstudy.com](https://firststepstudy.com)
 
 ---
@@ -33,8 +33,8 @@ I build software across automation, full-stack development, and quantitative res
 
 - **Languages:** Python, JavaScript, TypeScript, Java, C, SQL, R
 - **Web:** React, Next.js, Node.js, REST APIs
-- **Cloud, Backend & Data:** Google Apps Script, Pipedream, Supabase, Stripe API, Docker, webhooks
-- **Development & Quantitative Tools:** Git, GitHub Actions, Linux, Claude Code, Codex, QuantConnect LEAN, pytest, Ruff
+- **Cloud, Backend & Data:** Google Apps Script, Pipedream, Supabase, PostgreSQL, SQLite, Railway, Vercel Functions, Stripe API, Anthropic Claude API, Docker, webhooks
+- **Development & Quantitative Tools:** Git, GitHub Actions, Linux, Claude Code, Codex, QuantConnect LEAN, Pydantic, pytest, Ruff
 
 ---
 
